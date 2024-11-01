@@ -21,8 +21,6 @@ This Wiki is designed to:
 * Provide step-by-step installation guides for the bioacoustic software packages being used.
 * Offer detailed user guides on how to input, process, and analyze vocalizations using these tools.
 * Share scripts, code snippets, and troubleshooting tips for common challenges when analyzing bioacoustic data.
-* Provide supplementary material to help users with varying levels of experience apply advanced statistical and ecological methods, such as Coupon Collector, Capture-Recapture, and Hill Numbers for estimating vocal repertoire size.
-
 
 # Software Tools Overview
 Below is a brief description of each tool reviewed in our study. Click on the links for detailed user guides and installation instructions:
