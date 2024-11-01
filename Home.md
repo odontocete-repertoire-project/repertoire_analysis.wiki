@@ -4,7 +4,8 @@ The collection of all possible sounds an animal can produce is called vocal repe
 
 ![image](https://github.com/user-attachments/assets/18ea6dbc-dc41-4967-acf2-8f7f9f56c9eb)
 
-Odontoceti is an excellent lineage to test the hypothesis that evolutionary changes in vocal repertoire diversity are linked to key components of social living. These species have vocal repertoires of different sizes and complexity and live in groups that vary in size and types of social bonds. 
+Odontoceti is an excellent lineage to test the hypothesis that evolutionary changes in vocal repertoire diversity are linked to key components of social living. These species have vocal repertoires of different sizes and complexity and live in groups that vary in size and types of social bonds. Quantifying the vocal repertoire of open learner species is undoubtedly challenging, yet such characterization represents an important first step in understanding how these animals organize socially, and the evolutionary basis of their communication.
+
 
 ## The goal of this global initiative is two-fold:
 1. Create an open-source pipeline (using ML tools) to generate comparable measures of vocal repertoires including size, diversity, composition, and acoustic structure for various species across the tree of life of Odontoceti, that vary in their social organization.
