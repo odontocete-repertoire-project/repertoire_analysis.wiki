@@ -18,7 +18,6 @@ Together this will facilitate the generation of species-level vocal repertoire m
 This Wiki is designed to:
 
 * Serve as a centralized, open source for data across the odontocete phylogeny to be collected from and used by collaborators.
-     *Note: We request that contributors allow for contours and metadata be open access. Raw recordings would require permission from originator prior to sharing.
 * Provide step-by-step installation guides for the bioacoustic software packages being used.
 * Offer detailed user guides on how to input, process, and analyze vocalizations using these tools.
 * Share scripts, code snippets, and troubleshooting tips for common challenges when analyzing bioacoustic data.
@@ -47,8 +46,10 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 
 2. Gagne E, Perez-Ortega B, Hendry AP, Melo-Santos G, Walmsley SF, Rege-Colt M, Austin M and May-Collado LJ (2022) Dolphin communication during widespread systematic noise reduction-a natural experiment amid COVID-19 lockdowns. Front. Remote Sens. 3:934608. doi: [10.3389/frsen.2022.934608](https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2022.934608/full)
 
+# Collaboration
+We are actively seeking collaborators who can provide acoustic data from species across the phylogeny, so that we can have exhaustive and comprehensive representations across their tree of life! We request contributors to allow for contours to be open access on the website and the metadata. Raw recordings will require permission from owners before we share them. 
 
-
+For more information, please contact Dr. Laura J May Collado (lmaycoll@uvm.edu).
 
 
 
