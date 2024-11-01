@@ -12,3 +12,31 @@ Odontoceti is an excellent lineage to test the hypothesis that evolutionary chan
 
 2. To use these metrics to estimate the rate of evolutionary change of vocal repertoires, and test for evolutionary correlations and test hypothesis about the factors shaping vocal repertoires in toothed whales (i.e., social living, environment).
 
+
+# Purpose of This Wiki
+This Wiki is designed to:
+
+* Serve as a centralized, open source for data across the odontocete phylogeny to be collected from and used by collaborators.
+* Provide step-by-step installation guides for the bioacoustic software packages being used.
+* Offer detailed user guides on how to input, process, and analyze vocalizations using these tools.
+* Share scripts, code snippets, and troubleshooting tips for common challenges when analyzing bioacoustic data.
+* Provide supplementary material to help users with varying levels of experience apply advanced statistical and ecological methods, such as Coupon Collector, Capture-Recapture, and Hill Numbers for estimating vocal repertoire size.
+
+
+# Software Tools Overview
+Below is a brief description of each tool reviewed in our study. Click on the links for detailed user guides and installation instructions:
+
+[Luscinia](https://github.com/austinmaia/ml-framework-repertoire/wiki/Luscinia): A bioacoustics analysis tool well-suited for manual contour detection and tracing. It features robust tools for extracting frequency and temporal features, and built-in multivariate analyses for repertoire similarity.
+
+[Beluga](https://github.com/austinmaia/ml-framework-repertoire/wiki/Beluga-and-ARTwarp): A semi-automated software specializing in the detection and categorization of acoustic contours. Its machine learning features strike a balance between automation and manual oversight.
+
+[ARTwarp](https://github.com/austinmaia/ml-framework-repertoire/wiki/Beluga-and-ARTwarp#artwarp): Focuses on fully automated contour similarity-based categorization. It offers flexible settings for defining similarity thresholds, making it a powerful tool for acoustic categorization.
+
+[DeepSqueak](https://github.com/austinmaia/ml-framework-repertoire/wiki/DeepSqueak): A machine-learning-driven package for semi-automated contour detection and classification. It excels in speed and ease of use while providing accurate contour categorization across large datasets.
+
+[PAMGuard](https://github.com/austinmaia/ml-framework-repertoire/wiki/PAMGUARD): Designed primarily for passive acoustic monitoring, this tool automates call detection but may require extensive post-processing for contour extraction and categorization.
+
+[SASLab](https://github.com/austinmaia/ml-framework-repertoire/wiki/SASLab-Pro): A comprehensive bioacoustic analysis package that includes fully automated detection and contour extraction tools but requires additional customization for optimal performance in vocal repertoire studies.
+
+![Presentation1](https://github.com/user-attachments/assets/9d1236f8-37bf-48f3-820b-a63dea41f108)
+
