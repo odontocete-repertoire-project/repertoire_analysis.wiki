@@ -7,16 +7,18 @@ The collection of all possible sounds an animal can produce is called vocal repe
 Odontoceti is an excellent lineage to test the hypothesis that evolutionary changes in vocal repertoire diversity are linked to key components of social living. These species have vocal repertoires of different sizes and complexity and live in groups that vary in size and types of social bonds. Quantifying the vocal repertoire of open learner species is undoubtedly challenging, yet such characterization represents an important first step in understanding how these animals organize socially, and the evolutionary basis of their communication.
 
 
-## The goal of this global initiative is two-fold:
+# The goal of this global initiative is two-fold:
 1. Create an open-source pipeline (using ML tools) to generate comparable measures of vocal repertoires including size, diversity, composition, and acoustic structure for various species across the tree of life of Odontoceti, that vary in their social organization.
 
 2. To use these metrics to estimate the rate of evolutionary change of vocal repertoires, and test for evolutionary correlations and test hypothesis about the factors shaping vocal repertoires in toothed whales (i.e., social living, environment).
 
+Together this will facilitate the generation of species-level vocal repertoire manuscripts, expanding our understanding of present and past factors shaping their communication. 
 
-# Purpose of This Wiki
+## Purpose of This Wiki
 This Wiki is designed to:
 
 * Serve as a centralized, open source for data across the odontocete phylogeny to be collected from and used by collaborators.
+     *Note: We request that contributors allow for contours and metadata be open access. Raw recordings would require permission from originator prior to sharing.
 * Provide step-by-step installation guides for the bioacoustic software packages being used.
 * Offer detailed user guides on how to input, process, and analyze vocalizations using these tools.
 * Share scripts, code snippets, and troubleshooting tips for common challenges when analyzing bioacoustic data.
@@ -39,4 +41,14 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 [SASLab](https://github.com/austinmaia/ml-framework-repertoire/wiki/SASLab-Pro): A comprehensive bioacoustic analysis package that includes fully automated detection and contour extraction tools but requires additional customization for optimal performance in vocal repertoire studies.
 
 ![Presentation1](https://github.com/user-attachments/assets/9d1236f8-37bf-48f3-820b-a63dea41f108)
+
+# Publications using this methodology
+1. Rege-Colt, M., Oswald, J.N., De Weerdt, J. et al. Whistle repertoire and structure reflect ecotype distinction of pantropical spotted dolphins in the Eastern Tropical Pacific. Sci Rep 13, 13449 (2023). [https://doi.org/10.1038/s41598-023-40691-8](https://doi.org/10.1038/s41598-023-40691-8)
+
+2. Gagne E, Perez-Ortega B, Hendry AP, Melo-Santos G, Walmsley SF, Rege-Colt M, Austin M and May-Collado LJ (2022) Dolphin communication during widespread systematic noise reduction-a natural experiment amid COVID-19 lockdowns. Front. Remote Sens. 3:934608. doi: [10.3389/frsen.2022.934608](https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2022.934608/full)
+
+
+
+
+
 
