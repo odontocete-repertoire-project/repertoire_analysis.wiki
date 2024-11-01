@@ -47,8 +47,8 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 # Collaboration
 We are actively seeking collaborators who can provide acoustic data from species across the phylogeny, so that we can have exhaustive and comprehensive representations across their tree of life! We request contributors to allow for contours to be open access on the website and the metadata. Raw recordings will require permission from owners before we share them. 
 
-For more information, please contact Dr. Laura J May Collado (lmaycoll@uvm.edu).
+For more information, please contact Dr. Laura J May Collado (lmaycoll@uvm.edu) at the University of Vermont.
 
-![image](https://github.com/user-attachments/assets/27cd1396-51b0-4968-b7ce-5cd80f7b2238)
+                           ![image](https://github.com/user-attachments/assets/27cd1396-51b0-4968-b7ce-5cd80f7b2238)
 
 
