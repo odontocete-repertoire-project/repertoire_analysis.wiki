@@ -46,9 +46,9 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 
 3. Gagne E, Perez-Ortega B, Hendry AP, Melo-Santos G, Walmsley SF, Rege-Colt M, Austin M and May-Collado LJ (2022) Dolphin communication during widespread systematic noise reduction-a natural experiment amid COVID-19 lockdowns. Front. Remote Sens. 3:934608. doi: [10.3389/frsen.2022.934608](https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2022.934608/full).
 
-4. Antichi, S., Austin, M., May-Collado, L.J., Urban, J. R., Martinez-Aguilar, S., and L. Viloria-Gomora. 2023. Differences in the whistles of two ecotypes of bottlenose dolphins in the Gulf of California. Submitted to Journal of the Acoustical Society of America- Express Letters. [https://doi.org/10.1121/10.0019502](https://doi.org/10.1121/10.0019502).
+4. Antichi, S., Rege-Colt, M., Austin, M., May-Collado, L.J., Carlon-Beltran, O., Urban, J., Martinez-Aguilar, S., and L. Viloria-Gomora. 2024. Whistles contour variation between two sympatric dolphin species in the Gulf of California. Hydrobiology. [https://doi.org/10.1007/s10750-024-05675-3](https://doi.org/10.1007/s10750-024-05675-3).
 
-5. Antichi, S., Rege-Colt, M., Austin, M., May-Collado, L.J., Carlon-Beltran, O., Urban, J., Martinez-Aguilar, S., and L. Viloria-Gomora. 2024. Whistles contour variation between two sympatric dolphin species in the Gulf of California. Hydrobiology. [https://doi.org/10.1007/s10750-024-05675-3](https://doi.org/10.1007/s10750-024-05675-3).
+5. Antichi, S., Austin, M., May-Collado, L.J., Urban, J. R., Martinez-Aguilar, S., and L. Viloria-Gomora. 2023. Differences in the whistles of two ecotypes of bottlenose dolphins in the Gulf of California. Journal of the Acoustical Society of America- Express Letters. [https://doi.org/10.1121/10.0019502](https://doi.org/10.1121/10.0019502).
 
 6. Melos-Santos, G., Figueiredo Rodrigues, A. L., Tardin, R. H., de Sa Maciel, I., Marmontel, M., Da Silva, M. L., and L. J. May-Collado. 2019.The newly described Araguaian river dolphins, Inia araguaiaensis (Cetartyodactyla, Iniidae), produce a diverse repertoire of acoustic signals. Peer J. [https://peerj.com/articles/6670/](https://peerj.com/articles/6670/)
 
