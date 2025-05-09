@@ -50,7 +50,7 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 
 5. Antichi, S., Rege-Colt, M., Austin, M., May-Collado, L.J., Carlon-Beltran, O., Urban, J., Martinez-Aguilar, S., and L. Viloria-Gomora. 2024. Whistles contour variation between two sympatric dolphin species in the Gulf of California. Hydrobiology. [https://doi.org/10.1007/s10750-024-05675-3](https://doi.org/10.1007/s10750-024-05675-3).
 
-6. Melos-Santos, G., Figueiredo Rodrigues, A. L., Tardin, R. H., de Sa Maciel, I., Marmontel, M., Da Silva, M. L., and L. J. May-Collado. 2019.The newly described Araguaian river dolphins, Inia araguaiaensis (Cetartyodactyla, Iniidae), produce a diverse repertoire of acoustic signals. Peer J. [https://peerj.com/articles/6670/]
+6. Melos-Santos, G., Figueiredo Rodrigues, A. L., Tardin, R. H., de Sa Maciel, I., Marmontel, M., Da Silva, M. L., and L. J. May-Collado. 2019.The newly described Araguaian river dolphins, Inia araguaiaensis (Cetartyodactyla, Iniidae), produce a diverse repertoire of acoustic signals. Peer J. [https://peerj.com/articles/6670/](https://peerj.com/articles/6670/)
 
 # Collaboration
 We are actively seeking collaborators who can provide acoustic data from species across the phylogeny, so that we can have exhaustive and comprehensive representations across their tree of life! We request contributors to allow for contours to be open access on the website and the metadata. Raw recordings will require permission from owners before we share them. 
