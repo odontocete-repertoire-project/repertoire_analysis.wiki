@@ -40,7 +40,7 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 ![Presentation1](https://github.com/user-attachments/assets/9d1236f8-37bf-48f3-820b-a63dea41f108)
 
 # Publications using this methodology
-1. Austin, M., Oswald, J. N., Rege-Colt, M, Gagne, E., Ramos, E. A., De Weerdt, J., Ransome, N. and L. J. May-Collado. _In press_. A computational framework to characterize and compare the tonal repertoires of toothed whales. Methods in Ecology and Evolution.
+1. Austin, M., Oswald, J. N., Rege-Colt, M, Gagne, E., Ramos, E. A., De Weerdt, J., Ransome, N. and L. J. May-Collado.2025. A computational framework to characterize and compare the tonal repertoires of toothed whales. Methods in Ecology and Evolution. 00:1–19.[https://doi.org/10.1111/2041-210X.70065](https://doi.org/10.1111/2041-210X.70065)
 
 2. Rege-Colt, M., Oswald, J.N., De Weerdt, J. et al. Whistle repertoire and structure reflect ecotype distinction of pantropical spotted dolphins in the Eastern Tropical Pacific. Sci Rep 13, 13449 (2023). [https://doi.org/10.1038/s41598-023-40691-8](https://doi.org/10.1038/s41598-023-40691-8).
 
