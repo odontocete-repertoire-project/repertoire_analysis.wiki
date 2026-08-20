@@ -40,17 +40,19 @@ Below is a brief description of each tool reviewed in our study. Click on the li
 ![Presentation1](https://github.com/user-attachments/assets/9d1236f8-37bf-48f3-820b-a63dea41f108)
 
 # Publications using this methodology
-1. Austin, M., Oswald, J. N., Rege-Colt, M, Gagne, E., Ramos, E. A., De Weerdt, J., Ransome, N. and L. J. May-Collado.2025. A computational framework to characterize and compare the tonal repertoires of toothed whales. Methods in Ecology and Evolution. 00:1–19.[https://doi.org/10.1111/2041-210X.70065](https://doi.org/10.1111/2041-210X.70065)
+1. May-Collado, L.J., Austin, M., Bernier, L., Bernus, J., Brady, B., Viegas, L., and E. A. Ramos. 2025. A Detailed Characterization of the Whistle Repertoire of Fraser's Dolphins (Lagenodelphis hosei) from the Lesser Antilles. Marine Mammal Science, 42 (1): e70701 (open access). https://doi.org/10.1111/mms.70101 
 
-2. Rege-Colt, M., Oswald, J.N., De Weerdt, J. et al. Whistle repertoire and structure reflect ecotype distinction of pantropical spotted dolphins in the Eastern Tropical Pacific. Sci Rep 13, 13449 (2023). [https://doi.org/10.1038/s41598-023-40691-8](https://doi.org/10.1038/s41598-023-40691-8).
+2. Austin, M., Oswald, J. N., Rege-Colt, M, Gagne, E., Ramos, E. A., De Weerdt, J., Ransome, N. and L. J. May-Collado.2025. A computational framework to characterize and compare the tonal repertoires of toothed whales. Methods in Ecology and Evolution. 00:1–19.[https://doi.org/10.1111/2041-210X.70065](https://doi.org/10.1111/2041-210X.70065)
 
-3. Gagne E, Perez-Ortega B, Hendry AP, Melo-Santos G, Walmsley SF, Rege-Colt M, Austin M and May-Collado LJ (2022) Dolphin communication during widespread systematic noise reduction-a natural experiment amid COVID-19 lockdowns. Front. Remote Sens. 3:934608. doi: [10.3389/frsen.2022.934608](https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2022.934608/full).
+3. Rege-Colt, M., Oswald, J.N., De Weerdt, J. et al. Whistle repertoire and structure reflect ecotype distinction of pantropical spotted dolphins in the Eastern Tropical Pacific. Sci Rep 13, 13449 (2023). [https://doi.org/10.1038/s41598-023-40691-8](https://doi.org/10.1038/s41598-023-40691-8).
 
-4. Antichi, S., Rege-Colt, M., Austin, M., May-Collado, L.J., Carlon-Beltran, O., Urban, J., Martinez-Aguilar, S., and L. Viloria-Gomora. 2024. Whistles contour variation between two sympatric dolphin species in the Gulf of California. Hydrobiology. [https://doi.org/10.1007/s10750-024-05675-3](https://doi.org/10.1007/s10750-024-05675-3).
+4. Gagne E, Perez-Ortega B, Hendry AP, Melo-Santos G, Walmsley SF, Rege-Colt M, Austin M and May-Collado LJ (2022) Dolphin communication during widespread systematic noise reduction-a natural experiment amid COVID-19 lockdowns. Front. Remote Sens. 3:934608. doi: [10.3389/frsen.2022.934608](https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2022.934608/full).
 
-5. Antichi, S., Austin, M., May-Collado, L.J., Urban, J. R., Martinez-Aguilar, S., and L. Viloria-Gomora. 2023. Differences in the whistles of two ecotypes of bottlenose dolphins in the Gulf of California. Journal of the Acoustical Society of America- Express Letters. [https://doi.org/10.1121/10.0019502](https://doi.org/10.1121/10.0019502).
+5. Antichi, S., Rege-Colt, M., Austin, M., May-Collado, L.J., Carlon-Beltran, O., Urban, J., Martinez-Aguilar, S., and L. Viloria-Gomora. 2024. Whistles contour variation between two sympatric dolphin species in the Gulf of California. Hydrobiology. [https://doi.org/10.1007/s10750-024-05675-3](https://doi.org/10.1007/s10750-024-05675-3).
 
-6. Melos-Santos, G., Figueiredo Rodrigues, A. L., Tardin, R. H., de Sa Maciel, I., Marmontel, M., Da Silva, M. L., and L. J. May-Collado. 2019.The newly described Araguaian river dolphins, Inia araguaiaensis (Cetartyodactyla, Iniidae), produce a diverse repertoire of acoustic signals. Peer J. [https://peerj.com/articles/6670/](https://peerj.com/articles/6670/)
+6. Antichi, S., Austin, M., May-Collado, L.J., Urban, J. R., Martinez-Aguilar, S., and L. Viloria-Gomora. 2023. Differences in the whistles of two ecotypes of bottlenose dolphins in the Gulf of California. Journal of the Acoustical Society of America- Express Letters. [https://doi.org/10.1121/10.0019502](https://doi.org/10.1121/10.0019502).
+
+7. Melos-Santos, G., Figueiredo Rodrigues, A. L., Tardin, R. H., de Sa Maciel, I., Marmontel, M., Da Silva, M. L., and L. J. May-Collado. 2019.The newly described Araguaian river dolphins, Inia araguaiaensis (Cetartyodactyla, Iniidae), produce a diverse repertoire of acoustic signals. Peer J. [https://peerj.com/articles/6670/](https://peerj.com/articles/6670/)
 
 # Collaboration
 We are actively seeking collaborators who can provide acoustic data from species across the phylogeny, so that we can have exhaustive and comprehensive representations across their tree of life! We request contributors to allow for contours to be open access on the website and the metadata. Raw recordings will require permission from owners before we share them. 
