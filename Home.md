@@ -57,7 +57,8 @@ We are actively seeking collaborators who can provide acoustic data from species
 
 For more information, please contact Dr. Laura J May Collado (lmaycoll@uvm.edu) at the University of Vermont.
 
-<img width="656" height="266" alt="ONDAS-Lab2" src="https://github.com/user-attachments/assets/6147a3ff-89eb-4945-b87c-d40b8170ef3c" />
+
+<img width="1080" height="530" alt="ONDAS-Lab1_thump" src="https://github.com/user-attachments/assets/f91fd663-987c-4383-9694-7ad81d52ce35" />
 
 
 
